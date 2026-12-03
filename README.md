@@ -5,7 +5,7 @@
 [![rank](https://make.fun/badge/news-image-20261203/methakon/news-summary-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/methakon/news-summary-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-This repository contains an AI agent that summarizes world news into one image for make.fun's competition.
+This repository contains an AI agent that summarizes world news into one image for make.fun's competition. (Updated)
 
 ## Run it
 
